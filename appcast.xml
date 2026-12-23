@@ -1,0 +1,54 @@
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Cone Player</title>
+        <sparkle:bundleIdentifier>com.jeffevertse.ConePlayer</sparkle:bundleIdentifier>
+        <item>
+            <title>0.3.3</title>
+            <pubDate>Wed, 23 Dec 2026 09:31:10 +0100</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Cone Player 0.3.3</h2>
+<ul>
+  <li><strong>No more freezes when switching files.</strong> Moving to another file could make Cone Player stop responding since 0.3.0. It now gets each file's length from VLC instead of asking for it while the file changes.</li>
+  <li><strong>One window.</strong> Opening a file from Finder or the Dock while Cone Player is running plays it in the window you already have, instead of opening a new one. Opening several files at once plays the first and queues the rest.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/jeffevertse/cone-player/releases/download/v0.3.3/ConePlayer-0.3.3.dmg" length="54974455" type="application/octet-stream" sparkle:edSignature="aD6nEdxcPiyBiEPNaEEmurC0n6cU/7choL0nv7b37IQ/J19kKsNKpJ1ljO96rtdjS5eA2eSzLladrEXhjoRRCw=="/>
+        </item>
+        <item>
+            <title>0.3.2</title>
+            <pubDate>Wed, 23 Dec 2026 09:31:10 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Cone Player 0.3.2</h2>
+<ul>
+  <li>The Cone Player mark, the window title and the full-screen button in the top bar now line up with the window's close, minimise and zoom buttons.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/jeffevertse/cone-player/releases/download/v0.3.2/ConePlayer-0.3.2.dmg" length="54980429" type="application/octet-stream" sparkle:edSignature="cSyKeMN2FdgexEgAyx7Rv+lMDdnOThK3OVbRyOeTs/Z1eEqTfHg76osqbgkIf4j29SENka4r2pEzEIRWuAGeDA=="/>
+        </item>
+        <item>
+            <title>0.3.1</title>
+            <pubDate>Wed, 23 Dec 2026 09:31:10 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Cone Player 0.3.1</h2>
+<ul>
+  <li><strong>Stricter update checks.</strong> Cone Player now only accepts an update feed that is signed and made for Cone Player, so a feed meant for another app can't be used.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/jeffevertse/cone-player/releases/download/v0.3.1/ConePlayer-0.3.1.dmg" length="54980130" type="application/octet-stream" sparkle:edSignature="IMSGhU4cJmyDJzZmsfNNs1kcfuA0Ym8bw/Ywt2irDEWxsBzVLQdQ/L96eSDpL8wI75OgPRtfTifWPEpj4TqkCQ=="/>
+        </item>
+    </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: GspYSrUOELjWr+2yAn+WqC/VlQY5doXU5TjwrhHkVOnxuMaDXm6gLcyKl/lCXji+KBcCS3cj8xG+0cExcbDxAA==
+length: 3442
+-->
