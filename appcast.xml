@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Cone Player</title>
         <sparkle:bundleIdentifier>com.jeffevertse.ConePlayer</sparkle:bundleIdentifier>
         <item>
+            <title>0.4.0</title>
+            <pubDate>Wed, 23 Dec 2026 17:56:14 +0100</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Cone Player 0.4.0</h2>
+<ul>
+  <li><strong>Half the size.</strong> Cone Player is now made for Macs with Apple silicon only, which makes the app and its download less than half as big.</li>
+  <li><strong>No more freezes when a video starts.</strong> Cone Player could stop responding, rarely, as a video began to play, for example when opening one with Cone Player closed.</li>
+  <li><strong>Intel Macs:</strong> 0.3.4 stays the latest version for Macs with an Intel processor; they won't be offered this update.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/jeffevertse/cone-player/releases/download/v0.4.0/ConePlayer-0.4.0.dmg" length="19090188" type="application/octet-stream" sparkle:edSignature="+OXHl179gAPAPNL3DNlqwfq8H+P+F4VUncgN5D0SLReJiF7i2C0R4p8yWc4BqGqcbCCuAX80iKyHT2rJzdjNDw=="/>
+        </item>
+        <item>
             <title>0.3.4</title>
             <pubDate>Wed, 23 Dec 2026 09:49:37 +0100</pubDate>
             <sparkle:version>13</sparkle:version>
@@ -49,6 +65,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: XC9wqyu/0Ej6sLE0gdmZq9f8fZQu5gsynQbi9G5CqsUJLdC3Kt8KmujNkdNPmP+8pxsplziUjL5NIdvCK1oFBg==
-length: 3420
+edSignature: jVXmOBlD66NKsIhJKkC0sSa+6pAe1LcID1udwkOetRzcixQVbV+RVkkaBWNHR0wq3SKZgFr+CnDOBRiY8ZAsDQ==
+length: 4689
 -->
