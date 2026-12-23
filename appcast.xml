@@ -7,6 +7,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Cone Player</title>
         <sparkle:bundleIdentifier>com.jeffevertse.ConePlayer</sparkle:bundleIdentifier>
         <item>
+            <title>0.3.4</title>
+            <pubDate>Wed, 23 Dec 2026 09:49:37 +0100</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Cone Player 0.3.4</h2>
+<ul>
+  <li>In full screen, the Cone Player mark, the title and the full-screen button are centred in the top bar, and the button shows that it exits full screen.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/jeffevertse/cone-player/releases/download/v0.3.4/ConePlayer-0.3.4.dmg" length="54984673" type="application/octet-stream" sparkle:edSignature="yAf47VCOgFxliGGtP//huqpEGu0y0+HNOqRtEjsEee510x5Q+3mTji28hT66VRTT7eCrc0IR7qBxyZH3PgIfCQ=="/>
+        </item>
+        <item>
             <title>0.3.3</title>
             <pubDate>Wed, 23 Dec 2026 09:31:10 +0100</pubDate>
             <sparkle:version>12</sparkle:version>
@@ -33,22 +46,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/jeffevertse/cone-player/releases/download/v0.3.2/ConePlayer-0.3.2.dmg" length="54980429" type="application/octet-stream" sparkle:edSignature="cSyKeMN2FdgexEgAyx7Rv+lMDdnOThK3OVbRyOeTs/Z1eEqTfHg76osqbgkIf4j29SENka4r2pEzEIRWuAGeDA=="/>
         </item>
-        <item>
-            <title>0.3.1</title>
-            <pubDate>Wed, 23 Dec 2026 09:31:10 +0100</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Cone Player 0.3.1</h2>
-<ul>
-  <li><strong>Stricter update checks.</strong> Cone Player now only accepts an update feed that is signed and made for Cone Player, so a feed meant for another app can't be used.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/jeffevertse/cone-player/releases/download/v0.3.1/ConePlayer-0.3.1.dmg" length="54980130" type="application/octet-stream" sparkle:edSignature="IMSGhU4cJmyDJzZmsfNNs1kcfuA0Ym8bw/Ywt2irDEWxsBzVLQdQ/L96eSDpL8wI75OgPRtfTifWPEpj4TqkCQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: GspYSrUOELjWr+2yAn+WqC/VlQY5doXU5TjwrhHkVOnxuMaDXm6gLcyKl/lCXji+KBcCS3cj8xG+0cExcbDxAA==
-length: 3442
+edSignature: XC9wqyu/0Ej6sLE0gdmZq9f8fZQu5gsynQbi9G5CqsUJLdC3Kt8KmujNkdNPmP+8pxsplziUjL5NIdvCK1oFBg==
+length: 3420
 -->
