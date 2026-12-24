@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Cone Player</title>
         <sparkle:bundleIdentifier>com.jeffevertse.ConePlayer</sparkle:bundleIdentifier>
         <item>
+            <title>0.4.2</title>
+            <pubDate>Thu, 24 Dec 2026 11:17:16 +0100</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Cone Player 0.4.2</h2>
+<ul>
+  <li><strong>A cleaner light theme.</strong> Light mode is now white, with grey only where it helps: the sidebar, fields and tracks.</li>
+  <li><strong>Home looks like Settings.</strong> The library has one header across the window, with back and forward, the page title and Search, and the selected section in the sidebar is highlighted.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/jeffevertse/cone-player/releases/download/v0.4.2/ConePlayer-0.4.2.dmg" length="20388948" type="application/octet-stream" sparkle:edSignature="vjf0ci/3cASnSbWNLGfnltZw3glzqQbXiSM7BWPkAiEUqH7KjI97SWVGpOb/v3GWe99PBMjUo7s/VtDt09STAQ=="/>
+        </item>
+        <item>
             <title>0.4.1</title>
             <pubDate>Thu, 24 Dec 2026 09:59:50 +0100</pubDate>
             <sparkle:version>15</sparkle:version>
@@ -89,6 +104,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 7xC7QYmhCrzNrVcDfUZclYi/3ezvnmpqc1cxf/FmsSMSPYJ4zIs9+Ktqad0s2wHyFcDTLx9I+mmS7KnO3GwdBw==
-length: 6801
+edSignature: JIsnMfcpH5i6yISbwY8afO1OM3+rob2QX0Oi8DFbOXCdZ3TWy0CnyXa5Td1DTuNytqiKc0BWo5WJ6tQnEBWMBw==
+length: 7926
 -->
